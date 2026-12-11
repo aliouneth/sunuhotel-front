@@ -12,9 +12,9 @@ const fr: Dict = {
   cta_login: "Se connecter",
   features_title: "Tout ce qu'il faut pour tenir votre hôtel",
   owners_title: "Propriétaires d'hôtels",
-  owners_sub: "Créez votre hôtel sur la plateforme Sunuhotel et gérez réservations, employés, dépenses et tarifs depuis un seul tableau de bord.",
+  owners_sub: "Inscrivez votre hôtel sur la plateforme Sunuhotel et gérez réservations, employés, revenus, dépenses et tarifs; simplement!",
   owners_cta: "Créer mon hôtel",
-  owners_pricing_cta: "Commencer ici",
+  owners_pricing_cta: "Inscrire mon hotel",
   // Pricing
   pricing_title: "Des tarifs simples et clairs",
   pricing_sub: "Choisissez le plan adapté à la taille de votre établissement.",
@@ -671,12 +671,10 @@ credit_wallet_sub: "Enregistrez un encaissement (versement) sur le portefeuille 
   not_found_owners: "Espace hôteliers",
   not_found_help: "Besoin d'aide ?",
   // Landing page (identité Bolt.New recréée en thème amber)
-  landing_pill: "Plateforme SaaS multi-tenant",
   landing_title: "Gérez votre hôtel en toute confiance",
   landing_sub:
     "Sunuhotel est la plateforme tout-en-un pour les hôtels. Gérez les chambres, les réservations, les clients et les revenus — dans une interface élégante et bilingue.",
   landing_footnote: "Sans installation ni matériel. Une plateforme cloud accessible partout.",
-  landing_mock_url: "app.sunuhotel.com/dashboard",
   landing_kpi_occupancy: "Taux d'occupation",
   landing_kpi_revenue: "Revenu (aujourd'hui)",
   landing_kpi_adr: "ADR",
@@ -1392,12 +1390,10 @@ const en: Dict = {
   not_found_owners: "For hotel owners",
   not_found_help: "Need help?",
   // Landing page (Bolt.New identity, rebuilt in amber theme)
-  landing_pill: "Multi-tenant SaaS Platform",
   landing_title: "Manage your hotel with confidence",
   landing_sub:
     "Sunuhotel is the all-in-one platform for hotels. Manage rooms, bookings, guests, and revenue — all in one beautiful, bilingual interface.",
   landing_footnote: "No installation, no hardware. A cloud platform accessible from anywhere.",
-  landing_mock_url: "app.sunuhotel.com/dashboard",
   landing_kpi_occupancy: "Occupancy Rate",
   landing_kpi_revenue: "Revenue (Today)",
   landing_kpi_adr: "ADR",

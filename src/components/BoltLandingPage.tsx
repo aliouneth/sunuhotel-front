@@ -9,7 +9,6 @@ import {
   Layers,
   Percent,
   ShieldCheck,
-  Sparkles,
   Users,
   Wallet,
   type LucideIcon,
@@ -125,11 +124,7 @@ export function BoltLandingPage() {
 
       {/* Hero */}
       <section className="mx-auto max-w-6xl px-4 pb-14 pt-8 text-center sm:px-6 sm:pt-14">
-        <span className="inline-flex items-center gap-2 rounded-full border border-amber-200 bg-amber-100/60 px-4 py-1.5 text-xs font-semibold text-amber-800 sm:text-sm">
-          <Sparkles className="h-4 w-4" aria-hidden="true" />
-          {t("landing_pill")}
-        </span>
-        <h1 className="mx-auto mt-6 max-w-4xl text-balance text-4xl font-extrabold tracking-tight text-slate-900 sm:text-6xl">
+        <h1 className="mx-auto max-w-4xl text-balance text-4xl font-extrabold tracking-tight text-slate-900 sm:text-6xl">
           {t("landing_title")}
         </h1>
         <p className="mx-auto mt-6 max-w-2xl text-balance text-lg text-slate-600">
@@ -146,9 +141,6 @@ export function BoltLandingPage() {
               <span className="h-3 w-3 rounded-full bg-red-400" />
               <span className="h-3 w-3 rounded-full bg-yellow-400" />
               <span className="h-3 w-3 rounded-full bg-green-400" />
-            </span>
-            <span className="mx-auto hidden truncate rounded-md border border-slate-200 bg-white px-4 py-1 font-mono text-xs text-slate-500 sm:inline-block">
-              {t("landing_mock_url")}
             </span>
           </div>
           <div className="p-4 sm:p-6">
